@@ -1,1 +1,1 @@
-Sitecore Endpoints wiki!
+Sitecore Endpoints
